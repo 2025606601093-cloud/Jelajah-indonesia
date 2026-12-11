@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jelajah Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="logo" href="#" onclick="showHome()">Jelajah<span>Indonesia.</span></a>
+    <button class="nav-home" onclick="showHome()">⌂ Beranda</button>
+  </header>
+
+  <main>
+    <section id="homePage">
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">PESONA NUSANTARA 🇮🇩</span>
+          <h1>Jelajahi Pesona<br><span>Indonesia</span></h1>
+          <p>Perjalanan mengenal keindahan alam, kelezatan kuliner, dan kekayaan tradisi Indonesia.</p>
+          <button class="main-btn" onclick="showCategories()">Mulai Menjelajah <span>←</span></button>
+        </div>
+        <div class="hero-note">DISCOVER · EXPLORE · EXPERIENCE</div>
+      </section>
+
+      <section class="intro section-wrap">
+        <span class="eyebrow dark">SELAMAT DATANG</span>
+        <h2>Selamat Datang di Indonesia</h2>
+        <p>Negeri kepulauan yang indah, dengan pantai yang memukau, gunung berapi, kuliner khas, dan budaya yang beragam.</p>
+      </section>
+
+      <section id="categoryArea" class="section-wrap">
+        <div class="section-title">
+          <span class="eyebrow dark">EXPLORE INDONESIA</span>
+          <h2>Apa yang Ingin Anda Jelajahi?</h2>
+          <p>Pilih kategori yang ingin Anda jelajahi.</p>
+        </div>
+
+        <div class="category-grid">
+          <button class="category-card food-cat" onclick="openCategory('food')">
+            <span>🍛</span><h3>Makanan</h3><p>Jelajahi kuliner khas Indonesia.</p>
+          </button>
+          <button class="category-card drink-cat" onclick="openCategory('drinks')">
+            <span>☕</span><h3>Minuman dan Kopi</h3><p>Kenali cita rasa minuman tradisional.</p>
+          </button>
+          <button class="category-card travel-cat" onclick="openCategory('places')">
+            <span>🏝️</span><h3>Destinasi Wisata</h3><p>Temukan tempat-tempat yang menarik untuk dikunjungi.</p>
+          </button>
+          <button class="category-card culture-cat" onclick="openCategory('culture')">
+            <span>🎭</span><h3>Budaya dan Tradisi</h3><p>Kenali warisan budaya Indonesia.</p>
+          </button>
+        </div>
+      </section>
+
+      <section class="feature section-wrap">
+        <div>
+          <span class="eyebrow">INDONESIA IS BEAUTIFUL</span>
+          <h2>Keindahan Tanpa Batas</h2>
+          <p>Dari pulau dan pantai hingga candi dan pasar tradisional, setiap tempat memiliki cerita yang menarik untuk dikenal.</p>
+          <button class="light-btn" onclick="openCategory('places')">Jelajahi Destinasi Wisata</button>
+        </div>
+      </section>
+    </section>
+
+    <section id="categoryPage" class="category-page hidden">
+      <div class="category-banner" id="categoryBanner">
+        <button class="back-btn" onclick="showHome()">← Kembali ke Beranda</button>
+        <div>
+          <span class="eyebrow" id="categoryEyebrow">JELAJAHI</span>
+          <h1 id="categoryTitle">Kategori</h1>
+          <p id="categoryDescription"></p>
+        </div>
+      </div>
+
+      <div class="section-wrap listing-wrap">
+        <div class="search-area">
+          <input id="searchInput" type="search" placeholder="Cari nama atau informasi...">
+          <button onclick="searchItems()">Cari</button>
+        </div>
+        <p id="resultMessage" class="result-message"></p>
+        <div id="itemsGrid" class="items-grid"></div>
+        <button class="bottom-home" onclick="showHome()">⌂ Kembali ke Halaman Utama</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="detailModal" class="modal hidden">
+    <div class="modal-backdrop" onclick="closeDetails()"></div>
+    <article class="modal-content">
+      <button class="close-modal" onclick="closeDetails()">×</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-text">
+        <span class="eyebrow dark" id="modalCategory"></span>
+        <h2 id="modalTitle"></h2>
+        <div id="modalInfo" class="modal-info"></div>
+        <p id="modalDescription"></p>
+        <div id="modalExtra" class="modal-extra"></div>
+      </div>
+    </article>
+  </div>
+
+  <footer>
+    <h3>Jelajah Indonesia 🇮🇩</h3>
+    <p>Mengenal keindahan Indonesia melalui tempat, budaya, dan cita rasanya.</p>
+    <span>© 2026 Jelajah Indonesia · Educational Project</span>
+  </footer>
+
+</body>
+</html>
